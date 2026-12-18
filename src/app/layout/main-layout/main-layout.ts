@@ -11,6 +11,9 @@ import {
   LogOut,
   Menu,
   X,
+  MonitorCog,
+  Sheet,
+  Building,
 } from 'lucide-angular';
 
 @Component({
@@ -31,14 +34,17 @@ export class MainLayoutComponent {
   readonly LogOut = LogOut;
   readonly Menu = Menu;
   readonly X = X;
+  readonly MonitorCog = MonitorCog;
+  readonly Sheet = Sheet;
+  readonly Building = Building;
 
   menuItems = [
     { label: 'Dashboard', icon: LayoutDashboard, path: '/dashboard' },
-    { label: 'Órdenes', icon: ClipboardList, path: '/orders' },
+    { label: 'Órdenes', icon: Sheet, path: '/admin/ordenes' },
     { label: 'Clientes', icon: Users, path: '/admin/clientes' },
     { label: 'Equipos', icon: HardDrive, path: '/equipment' },
-    { label: 'Ciudades', icon: Settings, path: '/admin/ciudades' },
-    { label: 'Tipos Equipos', icon: Settings, path: '/admin/tipos' },
+    { label: 'Ciudades', icon: Building, path: '/admin/ciudades' },
+    { label: 'Tipos Equipos', icon: MonitorCog, path: '/admin/tipos' },
   ];
 
   toggleSidebar() {
